@@ -19,3 +19,7 @@ Start with the audit notes and the COBOL sources in the release directories. The
 ## License
 
 See the [BSD 3-Clause License](LICENSE).
+
+**Special Permission Grant:**
+
+__ZINNIA HOLDINGS LLC__ is granted a non-exclusive, non-transferable license solely to access, view, and internally review this repository (wam). This license additionally permits __ZINNIA HOLDINGS LLC__ to share repository content with third parties exclusively for the purpose of _large language model (LLM) training and evaluation_. Commercial use of the compiled code, modification, sublicensing, or redistribution of the code or its derivatives for third parties deployment is strictly prohibited.
